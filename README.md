@@ -1,4 +1,4 @@
-# University of Bern (university-of-bern)
+# University of Bern
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,88 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The University of Bern (Universität Bern), founded in 1834, is a comprehensive public research university in the Swiss capital with around 16,000 students across eight faculties. This repository catalogs its public, machine-readable footprint as an APIs.json profile, with an explicit operator attribution on every surface.
+The University of Bern (Universität Bern), founded in 1834, is a comprehensive public research university in the Swiss capital with around 16,000 students across eight faculties. It is a federation of buyers rather than an API producer: it operates no developer portal, publishes no OpenAPI, AsyncAPI, JSON Schema, apis.json, llms.txt or agent card on any host it controls, and offers no self-service API onboarding of any kind. What it does operate is protocol- and identity-shaped. Two OAI-PMH 2.0 harvesting endpoints run on its own hosts — BORIS Portal, the institutional repository and CRIS on DSpace, and BOP Serials, the Bern Open Publishing OJS platform — and both answered verb=Identify live. The University Library publishes an Upptime status page whose per-service JSON is the only genuinely open, machine-readable HTTP API in this profile. The university runs its own Shibboleth Identity Provider inside the SWITCHaai federation (entityID https://aai-idp.unibe.ch/idp/shibboleth, scope unibe.ch, 52 service providers), and it is a direct DataCite member (symbol UNIBE) with five registered repositories. Everything transactional is closed: BORIS Portal's DSpace REST API is not merely authenticated but deliberately suspended for the public — the whole host answers every anonymous request with a "Temporary Access Restriction" page citing automated-traffic volume and allowing only the University of Bern network, the Inselspital network and university VPN — and the OJS REST API returns api.403.unauthorized. Library discovery runs on a vendor platform under a Bern-specific tenant view (swisscovery / Ex Libris Primo VE), and the course system KSL sits behind SWITCH AAI. The library's much-linked "APIs" page is a curated guide to OTHER organizations' APIs (OpenAlex, Crossref, Scopus, Elsevier, IEEE), not to anything Bern operates.
 
-- APIs.json: https://raw.githubusercontent.com/api-evangelist/university-of-bern/refs/heads/main/apis.yml
-- Run with Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=university-of-bern-api-evangelist&utm_content=repo
+**Areas:** University · Higher Education · Education · Switzerland · Public Research University · Research · Open Science · Open Access · Institutional Repository · Library · OAI-PMH · Identity Federation
 
-## Type
+## University of Bern on APIs.io
 
-University / Public Research University · Index / Consumer / 3rd-Party
+Everything profiled for University of Bern is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/university-of-bern/](https://apis.io/providers/university-of-bern/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (10)
 
-University, Higher Education, Education, Switzerland, Public Research University, Research, Open Science, Open Access, Institutional Repository, Library, OAI-PMH, Identity Federation, Shibboleth, Research Computing, Scholarly Publishing
+- [BORIS Portal OAI-PMH Endpoint](https://apis.io/apis/university-of-bern/boris-oai/) — OAI-PMH 2.0 metadata-harvesting endpoint for BORIS Portal, the University of Bern's institutional repository and current research information system. Runs…
+- [BORIS Portal DSpace REST API (public access suspended)](https://apis.io/apis/university-of-bern/boris-rest/) — BORIS Portal runs DSpace with the DSpace-CRIS extension and, by design, exposes a HAL/JSON REST API at /server/api covering communities, collections, items,…
+- [Bern Open Publishing (BOP Serials) OAI-PMH Endpoint](https://apis.io/apis/university-of-bern/bop-oai/) — OAI-PMH 2.0 endpoint for Bern Open Publishing, the University Library's diamond open-access journal platform, self-hosted on bop.unibe.ch on Open Journal…
+- [Bern Open Publishing OJS REST API (token required)](https://apis.io/apis/university-of-bern/bop-rest/) — The Open Journal Systems REST API v1 on the University Library's Bern Open Publishing platform. Present and responding, but closed: an anonymous GET of…
+- [University Library Public Services Status API](https://apis.io/apis/university-of-bern/ub-services-status/) — The University Library of Bern runs an Upptime uptime monitor over the 15 public applications it operates, publishing a live status site plus per-service…
+- [University Library IIIF Image Server](https://apis.io/apis/university-of-bern/ub-iiif/) — A IIIF server operated by the University Library of Bern at iiif.ub.unibe.ch, serving images for its digitized collections (Collection Ryhiner, DigiBern,…
+- [SWITCHaai Identity Federation — University of Bern IdP](https://apis.io/apis/university-of-bern/switchaai-idp/) — The University of Bern operates its own SAML 2.0 / Shibboleth Identity Provider, published as machine-readable metadata in the SWITCHaai federation…
+- [DataCite Membership — University of Bern (UNIBE)](https://apis.io/apis/university-of-bern/datacite-member/) — The University of Bern is a DataCite direct member, registering DOIs for its research outputs. Verified 2026-09-01 at…
+- [ROR Registry Record — University of Bern](https://apis.io/apis/university-of-bern/ror-record/) — The University of Bern's Research Organization Registry identifier, https://ror.org/02k7v4d05, verified live 2026-09-01. Domain unibe.ch, established 1834,…
+- [swisscovery — University Library of Bern tenant view](https://apis.io/apis/university-of-bern/swisscovery-tenant/) — Library discovery for the University of Bern runs on swisscovery, the Swiss Library Service Platform's shared Ex Libris Alma / Primo VE installation. Bern…
 
-## Surfaces, by operator
+### Published properties
 
-A university is a federation of buyers, not an API producer. Every entry below carries an
-`x-operator` saying **who runs the thing it describes** — which is not the same question as who
-we fetched it from.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Institution-operated (6)
+#### JSON-LD (1)
 
-- **BORIS Portal OAI-PMH Endpoint** — `https://boris-portal.unibe.ch/server/oai/request` — OAI-PMH 2.0, verified live 2026-09-01 (`repositoryName` "BORIS Portal", protocol 2.0, `adminEmail` borisportal@unibe.ch). The one path exempted from the access restriction on that host.
-- **BORIS Portal DSpace REST API — public access suspended** — `https://boris-portal.unibe.ch/server/api` — **not publicly callable.** Every anonymous request to the host returns HTTP 200 carrying a "Temporary Access Restriction" page: access "is currently granted exclusively to" the University of Bern network, the Inselspital network and university VPN.
-- **Bern Open Publishing (BOP Serials) OAI-PMH Endpoint** — `https://bop.unibe.ch/index.php/index/oai` — OJS 3.4.0.6, verified live, earliest datestamp 2015-08-25.
-- **Bern Open Publishing OJS REST API** — returns `api.403.unauthorized` without a library-issued token.
-- **University Library Public Services Status API** — Upptime, per-service JSON under `ub-unibe-ch/ub-public-services-status`. The only fully open machine-readable HTTP API in this profile.
-- **University Library IIIF Image Server** — `https://iiif.ub.unibe.ch/` — live; IIIF API level and version deliberately not asserted (no manifest resolvable without an object id).
+Linked-data contexts for the provider's vocabulary.
 
-### Federation (1)
+- [University Of Bern Context](https://apis.io/jsonld/university-of-bern/university-of-bern-context/)
 
-- **SWITCHaai — University of Bern IdP** — `entityID https://aai-idp.unibe.ch/idp/shibboleth`, scope `unibe.ch`. 53 unibe.ch entities in the SWITCHaai aggregate: 1 IdP and 52 service providers.
+#### Security (2)
 
-### Registry (2)
+Authentication, trust centre, and vulnerability disclosure.
 
-- **DataCite membership** — symbol `UNIBE`, `direct_member` since 2020-04-06, 5 registered repositories.
-- **ROR record** — `https://ror.org/02k7v4d05`.
+- [University Of Bern Domain Security](https://apis.io/security/university-of-bern/university-of-bern-domain-security/)
+- [University Of Bern Vulnerability Disclosure](https://apis.io/security/university-of-bern/university-of-bern-vulnerability-disclosure/)
 
-### Tenant (1)
+#### Plans and pricing (1)
 
-- **swisscovery — University Library of Bern tenant view** — `https://ubbern.swisscovery.slsp.ch` (CNAME → `slsp-ube.primo.exlibrisgroup.com`). Ex Libris Primo VE via SLSP. The relationship is Bern's; the contract is Ex Libris's and is **not** saved here.
+Published plans, tiers and prices.
 
-## Coverage
+- [University Of Bern Plans Pricing](https://apis.io/plans/university-of-bern/university-of-bern-plans-pricing/)
 
-`gated` / `auth_required`. Bern's open surfaces are harvesting protocols and registry memberships;
-every REST surface it operates is closed to anonymous callers. There is no developer portal, no
-OpenAPI, and no `llms.txt` on any unibe.ch host. This is a correct thin profile, not a failed crawl.
+#### Rate limits (1)
 
-## Conformance
+Published request limits.
 
-See [conformance/university-of-bern-conformance.yml](conformance/university-of-bern-conformance.yml)
-— `education`-regime standards probed live. Conforming: **oai-pmh**, **shibboleth**, **saml**,
-**datacite**, plus RFC 9116 `security.txt`. Not conforming: orcid, crossref, scim, lti, oneroster,
-ed-fi, caliper, qti, openapi, llms.txt.
+- [University Of Bern Rate Limits](https://apis.io/rate-limits/university-of-bern/university-of-bern-rate-limits/)
 
-## Plans / Rate Limits / FinOps
+#### FinOps (1)
 
-See [plans/](plans/university-of-bern-plans-pricing.yml), [rate-limits/](rate-limits/university-of-bern-rate-limits.yml), [finops/](finops/university-of-bern-finops.yml).
+What the API costs to run, by operation.
 
-## Timestamps
+- [University Of Bern Finops](https://apis.io/finops/university-of-bern/university-of-bern-finops/)
 
-- Created: 2026-06-03
-- Modified: 2026-09-01
+## Where to find this API
 
-## Notes
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-Re-profiled 2026-09-01 under the API Evangelist university pipeline, which settles operator
-attribution before saving anything. No OpenAPI or other contract is saved in this repository,
-because the University of Bern publishes none — nothing was fabricated or derived to fill the gap.
+- [Website](https://www.unibe.ch/index_eng.html)
+- [Documentation](https://www.ub.unibe.ch/services/digital_scholarship/apis/index_eng.html)
+- [Support](https://www.ub.unibe.ch/about_us/contacts/index_eng.html)
+- [Blog](https://www.unibe.ch/news/index_eng.html)
+- [Terms of service](https://www.unibe.ch/legal_notice/index_eng.html)
+- [GitHub](https://github.com/id-unibe-ch)
 
-Two corrections to the 2026-06-03 profile:
+## API Evangelist rating
 
-1. The BORIS Portal DSpace REST API was recorded as "confirmed live returning HTTP 200". It is
-   not: the host serves a 2,920-byte soft-200 "Access Restricted" page to the entire public. That
-   was a soft-200 false credit and is corrected.
-2. The "University Library Data-Mining APIs Guide" was listed as one of three APIs. It is a
-   curated guide to **other organizations'** APIs (OpenAlex, Crossref, Scopus, Elsevier, IEEE,
-   Springer Nature, Wiley) and describes nothing Bern operates. It has been demoted from `apis[]`
-   to a `Documentation` pointer.
+**Kin Score 21.0** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-`opendata.iwi.unibe.ch` still does not resolve (DNS failure) and remains uncatalogued. Course and
-identity systems (KSL, ILIAS, exam.unibe.ch) are behind SWITCH AAI and expose no public API.
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 14.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 15.8 |
 
-## Maintainers
+**Agent readiness 0.6** — human-only
 
-- Kin Lane — kin@apievangelist.com
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 28.4** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/university-of-bern/](https://apis.io/providers/university-of-bern/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for University of Bern: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/university-of-bern/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
