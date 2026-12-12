@@ -72,7 +72,7 @@ The University of Bern (Universität Bern), founded in 1834, is a comprehensive 
 
 Everything profiled for University of Bern is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/university-of-bern/](https://apis.io/providers/university-of-bern/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (26)
 
 - [BORIS Portal OAI-PMH Endpoint](https://apis.io/apis/university-of-bern/boris-oai/) — OAI-PMH 2.0 metadata-harvesting endpoint for BORIS Portal, the University of Bern's institutional repository and current research information system. Runs…
 - [BORIS Portal DSpace REST API (public access suspended)](https://apis.io/apis/university-of-bern/boris-rest/) — BORIS Portal runs DSpace with the DSpace-CRIS extension and, by design, exposes a HAL/JSON REST API at /server/api covering communities, collections, items,…
@@ -84,10 +84,32 @@ Everything profiled for University of Bern is published on APIs.io rather than i
 - [DataCite Membership — University of Bern (UNIBE)](https://apis.io/apis/university-of-bern/datacite-member/) — The University of Bern is a DataCite direct member, registering DOIs for its research outputs. Verified 2026-09-01 at…
 - [ROR Registry Record — University of Bern](https://apis.io/apis/university-of-bern/ror-record/) — The University of Bern's Research Organization Registry identifier, https://ror.org/02k7v4d05, verified live 2026-09-01. Domain unibe.ch, established 1834,…
 - [swisscovery — University Library of Bern tenant view](https://apis.io/apis/university-of-bern/swisscovery-tenant/) — Library discovery for the University of Bern runs on swisscovery, the Swiss Library Service Platform's shared Ex Libris Alma / Primo VE installation. Bern…
+- [University of Bern Activities API](https://apis.io/apis/university-of-bern/university-of-bern-activities-api/) — Activities
+- [University of Bern Client Prefixes API](https://apis.io/apis/university-of-bern/university-of-bern-client-prefixes-api/) — Client Prefixes
+- [University of Bern Clients API](https://apis.io/apis/university-of-bern/university-of-bern-clients-api/) — Clients
+- [University of Bern Credentials API](https://apis.io/apis/university-of-bern/university-of-bern-credentials-api/) — The credentials API from University of Bern, for credentials.
+- [University of Bern Doi API](https://apis.io/apis/university-of-bern/university-of-bern-doi-api/) — The Doi API from University of Bern, for doi.
+- [University of Bern Dois API](https://apis.io/apis/university-of-bern/university-of-bern-dois-api/) — DOIs
+- [University of Bern Events API](https://apis.io/apis/university-of-bern/university-of-bern-events-api/) — Events
+- [University of Bern Heartbeat API](https://apis.io/apis/university-of-bern/university-of-bern-heartbeat-api/) — Heartbeat
+- [University of Bern Media API](https://apis.io/apis/university-of-bern/university-of-bern-media-api/) — The Media API from University of Bern, for media.
+- [University of Bern Metadata API](https://apis.io/apis/university-of-bern/university-of-bern-metadata-api/) — The Metadata API from University of Bern, for metadata.
+- [University of Bern Prefixes API](https://apis.io/apis/university-of-bern/university-of-bern-prefixes-api/) — Prefixes
+- [University of Bern Provider Prefixes API](https://apis.io/apis/university-of-bern/university-of-bern-provider-prefixes-api/) — Provider Prefixes
+- [University of Bern Providers API](https://apis.io/apis/university-of-bern/university-of-bern-providers-api/) — Providers
+- [University of Bern Reports API](https://apis.io/apis/university-of-bern/university-of-bern-reports-api/) — Reports
+- [University of Bern Repositories API](https://apis.io/apis/university-of-bern/university-of-bern-repositories-api/) — The repositories API from University of Bern, for repositories.
+- [University of Bern Usage Tracker API](https://apis.io/apis/university-of-bern/university-of-bern-usage-tracker-api/) — Usage Tracker Metric API
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [University of Bern Agentic Access](https://apis.io/agentic-access/university-of-bern/university-of-bern-agentic-access/)
 
 #### JSON-LD (1)
 
@@ -95,30 +117,37 @@ Linked-data contexts for the provider's vocabulary.
 
 - [University Of Bern Context](https://apis.io/jsonld/university-of-bern/university-of-bern-context/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [University of Bern API Rules](https://apis.io/rules/university-of-bern/university-of-bern-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [University Of Bern Domain Security](https://apis.io/security/university-of-bern/university-of-bern-domain-security/)
-- [University Of Bern Vulnerability Disclosure](https://apis.io/security/university-of-bern/university-of-bern-vulnerability-disclosure/)
+- [University of Bern Authentication](https://apis.io/security/university-of-bern/university-of-bern-authentication/)
+- [University of Bern Domain Security](https://apis.io/security/university-of-bern/university-of-bern-domain-security/)
+- [University of Bern Vulnerability Disclosure](https://apis.io/security/university-of-bern/university-of-bern-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [University Of Bern Plans Pricing](https://apis.io/plans/university-of-bern/university-of-bern-plans-pricing/)
+- [University of Bern Plans Pricing](https://apis.io/plans/university-of-bern/university-of-bern-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [University Of Bern Rate Limits](https://apis.io/rate-limits/university-of-bern/university-of-bern-rate-limits/)
+- [University of Bern Rate Limits](https://apis.io/rate-limits/university-of-bern/university-of-bern-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [University Of Bern Finops](https://apis.io/finops/university-of-bern/university-of-bern-finops/)
+- [University of Bern Finops](https://apis.io/finops/university-of-bern/university-of-bern-finops/)
 
 ## Where to find this API
 
@@ -133,16 +162,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 14.3 |
+| Contract quality | 16.8 |
 | Contract governance | 18.2 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 15.8 |
+| Access clarity | 21.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -167,6 +196,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.4** — Education & Research
 
