@@ -111,6 +111,32 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [University of Bern Agentic Access](https://apis.io/agentic-access/university-of-bern/university-of-bern-agentic-access/)
 
+#### JSON Schema (21)
+
+The data models the API reads and writes.
+
+- [Activity](https://apis.io/schemas/university-of-bern/university-of-bern-activity/)
+- [ApiKey](https://apis.io/schemas/university-of-bern/university-of-bern-api-key/)
+- [ApiKeyCreated](https://apis.io/schemas/university-of-bern/university-of-bern-api-key-created/)
+- [certificate](https://apis.io/schemas/university-of-bern/university-of-bern-certificate/)
+- [Client](https://apis.io/schemas/university-of-bern/university-of-bern-client/)
+- [ClientPrefix](https://apis.io/schemas/university-of-bern/university-of-bern-client-prefix/)
+- [client-type](https://apis.io/schemas/university-of-bern/university-of-bern-client-type/)
+- [DoiDetailItem](https://apis.io/schemas/university-of-bern/university-of-bern-doi-detail-item/)
+- [DoiListItem](https://apis.io/schemas/university-of-bern/university-of-bern-doi-list-item/)
+- [Event](https://apis.io/schemas/university-of-bern/university-of-bern-event/)
+- [Links](https://apis.io/schemas/university-of-bern/university-of-bern-links/)
+- [MetaArray](https://apis.io/schemas/university-of-bern/university-of-bern-meta-array/)
+- [MetaCore](https://apis.io/schemas/university-of-bern/university-of-bern-meta-core/)
+- [Prefix](https://apis.io/schemas/university-of-bern/university-of-bern-prefix/)
+- [Provider](https://apis.io/schemas/university-of-bern/university-of-bern-provider/)
+- [ProviderPrefix](https://apis.io/schemas/university-of-bern/university-of-bern-provider-prefix/)
+- [Report](https://apis.io/schemas/university-of-bern/university-of-bern-report/)
+- [RepositoryResponse](https://apis.io/schemas/university-of-bern/university-of-bern-repository-response/)
+- [repositoryType](https://apis.io/schemas/university-of-bern/university-of-bern-repository-type/)
+- [subject](https://apis.io/schemas/university-of-bern/university-of-bern-subject/)
+- [TotalsObject](https://apis.io/schemas/university-of-bern/university-of-bern-totals-object/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
